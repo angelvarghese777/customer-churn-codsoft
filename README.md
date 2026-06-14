@@ -1,4 +1,6 @@
 # Customer Churn Prediction
+A machine learning model for predicting customer churn using Logistic Regression and Random Forest, selecting the most accurate model based on performance.
+
 
 ## Overview
 I did this project as part of the CodSoft internship tasks. This is a machine learning model that predicts whether a customer will stay subscribed to a service or leave.
